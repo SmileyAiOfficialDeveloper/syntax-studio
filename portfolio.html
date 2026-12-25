@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore original Roblox games created by Syntax Studios.">
+<title>Portfolio | Syntax Studios</title>
+<style>
+:root{
+--bg:#071326;--panel:#102746;--blue:#1684ff;
+--cyan:#43c5ff;--white:#f4f8ff;--muted:#a8bad2;
+--border:rgba(160,195,235,.15);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:var(--bg);color:var(--white);line-height:1.7}
+a{text-decoration:none;color:inherit}
+nav{
+position:sticky;top:0;z-index:10;padding:17px 7%;
+display:flex;justify-content:space-between;align-items:center;
+background:#071326ed;backdrop-filter:blur(15px);
+border-bottom:1px solid var(--border);
+}
+.logo{font-size:25px;font-weight:900}
+.logo span{color:var(--cyan)}
+nav a:last-child{color:var(--cyan);font-size:14px}
+.hero{
+text-align:center;padding:110px 7% 90px;
+background:
+radial-gradient(ellipse at 50% 0%,#1684ff44,transparent 65%),
+linear-gradient(135deg,#071326,#10284b);
+}
+.kicker{font-size:12px;color:var(--cyan);letter-spacing:2px;font-weight:bold}
+h1{font-size:clamp(42px,7vw,70px);line-height:1.1;margin:15px 0}
+.hero p{max-width:700px;margin:auto;color:var(--muted)}
+main{padding:80px 8%}
+.heading{text-align:center;margin-bottom:45px}
+.heading h2{font-size:35px;margin:10px 0}
+.heading p{color:var(--muted)}
+.projects{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:24px;max-width:1100px;margin:auto;
+}
+.project{
+overflow:hidden;border:1px solid var(--border);border-radius:22px;
+background:linear-gradient(145deg,#102746,#0b1d36);
+transition:transform .35s,border-color .35s,box-shadow .35s;
+}
+.project:hover{transform:translateY(-8px);border-color:#1684ff88;box-shadow:0 18px 40px #0005}
+.preview{
+height:190px;display:grid;place-items:center;
+background:
+radial-gradient(circle at 50% 50%,#1684ff30,transparent 60%),
+linear-gradient(135deg,#102e52,#10172e);
+border-bottom:1px solid var(--border);
+}
+.preview span{font-size:45px;color:#69bdff}
+.project-info{padding:25px}
+.project-info h3{font-size:20px;margin-bottom:8px}
+.project-info p{font-size:14px;color:var(--muted)}
+.status{
+display:inline-block;margin-top:18px;padding:7px 12px;
+border-radius:30px;font-size:11px;font-weight:bold;
+color:#ffd27b;background:#ffbb3518;border:1px solid #ffbb3544;
+letter-spacing:.7px;
+}
+.note{
+max-width:750px;margin:60px auto 0;padding:30px;
+text-align:center;border:1px solid var(--border);
+border-radius:20px;background:#ffffff06;
+}
+.note p{color:var(--muted);margin-top:10px}
+.btn{
+display:inline-block;margin-top:20px;padding:13px 22px;
+background:linear-gradient(120deg,#0878f9,#24a9ff);
+border-radius:12px;font-size:14px;font-weight:bold;
+transition:.3s;
+}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 25px #1684ff55}
+footer{
+padding:35px 8%;background:#050e1c;color:var(--muted);
+font-size:13px;text-align:center;
+}
+.reveal{opacity:0;transform:translateY(25px);transition:.8s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:600px){nav{padding:16px 5%}main{padding:65px 6%}}
+@media(prefers-reduced-motion:reduce){
+*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+.reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<a class="logo" href="index.html">SYNTAX<span>.</span></a>
+<a href="index.html">← Back to Main Website</a>
+</nav>
+
+<header class="hero">
+<div class="kicker">SYNTAX STUDIOS / PORTFOLIO</div>
+<h1>Our Portfolio.</h1>
+<p>A showcase of the original Roblox games created by Syntax Studios and the worlds we are building.</p>
+</header>
+
+<main>
+<div class="heading reveal">
+<div class="kicker">GAME SHOWCASE</div>
+<h2>Our Games</h2>
+<p>Our projects will appear here as they are ready to be presented.</p>
+</div>
+
+<div class="projects">
+
+<div class="project reveal">
+<div class="preview"><span>01</span></div>
+<div class="project-info">
+<h3>Project One</h3>
+<p>Game details, screenshots, and information will be added when the project is ready for submission.</p>
+<span class="status">PENDING SUBMISSION</span>
+</div>
+</div>
+
+<div class="project reveal">
+<div class="preview"><span>02</span></div>
+<div class="project-info">
+<h3>Project Two</h3>
+<p>Game details, screenshots, and information will be added when the project is ready for submission.</p>
+<span class="status">PENDING SUBMISSION</span>
+</div>
+</div>
+
+<div class="project reveal">
+<div class="preview"><span>03</span></div>
+<div class="project-info">
+<h3>Project Three</h3>
+<p>Game details, screenshots, and information will be added when the project is ready for submission.</p>
+<span class="status">PENDING SUBMISSION</span>
+</div>
+</div>
+
+</div>
+
+<div class="note reveal">
+<div class="kicker">STAY CONNECTED</div>
+<h2>Follow Our Games.</h2>
+<p>Stay connected with Syntax Studios for updates about our upcoming Roblox games and future releases.</p>
+<a class="btn" href="https://discord.gg/twabEPQxqX" target="_blank" rel="noopener noreferrer">Join Our Discord</a>
+</div>
+</main>
+
+<footer>
+<p><strong>SYNTAX STUDIOS.</strong> — Building Worlds. Creating Possibilities.</p>
+<p>© 2026 Syntax Studios. All rights reserved.</p>
+</footer>
+
+<script>
+if("IntersectionObserver" in window){
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("visible");
+observer.unobserve(entry.target);
+}
+});
+},{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+}else{
+document.querySelectorAll(".reveal").forEach(el=>el.classList.add("visible"));
+}
+</script>
+</body>
+</html>
