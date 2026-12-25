@@ -1,12 +1,11 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Syntax Studios — Roblox development, scripting, modeling and creative production.">
-<title>Syntax Studios | Roblox Development</title>
+<meta name="description" content="Syntax Studios — Creating original Roblox games and experiences.">
+<title>Syntax Studios | Creating Worlds</title>
 
 <style>
 :root{
@@ -20,7 +19,7 @@
 --border:rgba(160,195,235,.15);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
 body{
 font-family:Arial,Helvetica,sans-serif;
 background:var(--bg);
@@ -28,13 +27,12 @@ color:var(--white);
 line-height:1.7;
 overflow-x:hidden;
 }
-a{color:inherit;text-decoration:none}
-button,select{font:inherit}
+a{text-decoration:none;color:inherit}
 nav{
 position:sticky;top:0;z-index:100;
 display:flex;justify-content:space-between;align-items:center;
 gap:20px;padding:17px 7%;
-background:rgba(7,19,38,.88);
+background:rgba(7,19,38,.9);
 backdrop-filter:blur(18px);
 border-bottom:1px solid var(--border);
 transition:.3s;
@@ -42,18 +40,17 @@ transition:.3s;
 nav.scrolled{box-shadow:0 8px 35px #0005}
 .logo{font-size:25px;font-weight:900;letter-spacing:-1px;white-space:nowrap}
 .logo span{color:var(--cyan)}
-.nav-right{display:flex;align-items:center;gap:23px}
-.nav-links{display:flex;align-items:center;gap:22px}
+.nav-right{display:flex;align-items:center;gap:20px}
+.nav-links{display:flex;align-items:center;gap:19px;flex-wrap:wrap}
 .nav-links a{font-size:13px;color:var(--muted);transition:.25s}
-.nav-links a:hover,.nav-links a.active{color:var(--cyan)}
+.nav-links a:hover{color:var(--cyan)}
 .language{
 background:#102746;color:white;border:1px solid var(--border);
 padding:10px 12px;border-radius:12px;outline:none;cursor:pointer;
-max-width:145px;
 }
 .language option{background:#102746;color:white}
 .hero{
-min-height:660px;display:flex;align-items:center;
+min-height:670px;display:flex;align-items:center;
 padding:110px 9%;position:relative;overflow:hidden;
 background:
 radial-gradient(ellipse at 15% 30%,#087bff55,transparent 42%),
@@ -74,7 +71,7 @@ right:-130px;top:-120px;border:1px solid #63b5ff33;
 border-radius:50%;
 box-shadow:0 0 0 45px #63b5ff0a,0 0 0 100px #63b5ff08,0 0 100px #1684ff33;
 }
-.hero-content{position:relative;z-index:2;max-width:780px}
+.hero-content{position:relative;z-index:2;max-width:800px}
 .eyebrow{
 display:inline-block;padding:8px 14px;border:1px solid #48aaff55;
 border-radius:30px;color:var(--cyan);font-size:12px;
@@ -96,7 +93,7 @@ color:white;border:1px solid #ffffff20;
 box-shadow:0 8px 25px #0878f933;
 transition:transform .3s,box-shadow .3s,filter .3s;
 }
-.btn:hover{transform:translateY(-4px);box-shadow:0 13px 35px #0878f966;filter:brightness(1.12)}
+.btn:hover{transform:translateY(-4px);box-shadow:0 13px 35px #0878ff66;filter:brightness(1.12)}
 .btn.secondary{background:#ffffff0a;border:1px solid #ffffff30;box-shadow:none}
 .btn.secondary:hover{background:#ffffff18}
 section{padding:100px 8%}
@@ -104,8 +101,8 @@ section{padding:100px 8%}
 .kicker{color:var(--cyan);font-size:12px;font-weight:bold;letter-spacing:2px;text-transform:uppercase}
 .section-head h2{font-size:clamp(30px,5vw,45px);margin:10px 0}
 .section-head p{color:var(--muted)}
-.about-grid,.service-grid,.team-grid,.price-grid,.process-grid,.feature-grid{
-display:grid;grid-template-columns:repeat( auto-fit,minmax(220px,1fr));gap:22px;
+.card-grid{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;
 }
 .panel{
 background:linear-gradient(145deg,#102746,#0b1d36);
@@ -122,28 +119,31 @@ border-radius:14px;background:#1684ff20;color:var(--cyan);
 font-size:22px;
 }
 .about-section{background:linear-gradient(180deg,#09182d,#071326)}
-.stats{
-display:grid;grid-template-columns:repeat(3,1fr);gap:15px;
-margin-top:35px;
-}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:35px}
 .stat{padding:20px;border-radius:17px;background:#ffffff08;border:1px solid var(--border)}
 .stat strong{display:block;font-size:27px;color:var(--cyan)}
 .stat span{font-size:12px;color:var(--muted)}
-.services-section{background:#09182d}
-.service-number{font-size:12px;letter-spacing:2px;color:var(--cyan);font-weight:bold}
+.games-section{background:#09182d}
+.game-number{font-size:12px;letter-spacing:2px;color:var(--cyan);font-weight:bold}
 .directory-section{background:var(--bg)}
-.role{color:var(--cyan)!important;font-weight:bold;margin-top:5px}
 .member{text-align:center}
 .avatar{
 width:65px;height:65px;margin:0 auto 15px;border-radius:20px;
 display:grid;place-items:center;font-size:25px;font-weight:bold;
 background:linear-gradient(135deg,#0878f9,#5b4bd8);
 }
-.pricing-section{background:linear-gradient(180deg,#09182d,#0b1d38)}
-.price{font-size:32px;font-weight:900;color:var(--cyan);margin:12px 0}
-.panel ul{padding-left:20px;color:var(--muted);font-size:14px;margin-top:15px}
-.panel li{margin:7px 0}
-.featured{border-color:#1684ff99;box-shadow:0 0 35px #1684ff17}
+.role{color:var(--cyan)!important;font-weight:bold;margin-top:5px}
+.gamepasses-section{background:linear-gradient(180deg,#09182d,#0b1d38)}
+.status{
+display:inline-block;margin-top:18px;padding:7px 12px;
+border-radius:30px;font-size:11px;font-weight:bold;
+color:#ffd27b;background:#ffbb3518;border:1px solid #ffbb3544;
+letter-spacing:.7px;
+}
+.status.out{color:#ff9d9d;background:#ff454518;border-color:#ff454544}
+.pass-card{display:flex;flex-direction:column;align-items:flex-start}
+.pass-card .status{margin-top:auto}
+.pass-card p{margin-bottom:15px}
 .process-section{background:var(--bg)}
 .step{font-size:34px;color:var(--cyan);font-weight:900}
 .cta{
@@ -167,19 +167,23 @@ footer a{color:var(--cyan)}
 .hero-content>*:nth-child(2){animation-delay:.12s}
 .hero-content>*:nth-child(3){animation-delay:.24s}
 .hero-content>*:nth-child(4){animation-delay:.36s}
-@keyframes heroIn{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
-@media(max-width:850px){
+@keyframes heroIn{
+from{opacity:0;transform:translateY(25px)}
+to{opacity:1;transform:translateY(0)}
+}
+[dir="rtl"] body{text-align:right}
+[dir="rtl"] .nav-links{direction:rtl}
+[dir="rtl"] .panel ul{padding-right:20px;padding-left:0}
+@media(max-width:950px){
 nav{align-items:flex-start;flex-direction:column}
 .nav-right{width:100%;justify-content:space-between;flex-wrap:wrap}
-.nav-links{gap:14px;flex-wrap:wrap}
-.hero{min-height:570px;padding:90px 7%}
 }
 @media(max-width:600px){
 nav{padding:15px 5%}
 .nav-right{align-items:flex-start;flex-direction:column}
 .nav-links{gap:12px}
 .nav-links a{font-size:12px}
-.language{max-width:100%;width:100%}
+.language{width:100%}
 .hero{padding:85px 6%;min-height:560px}
 .hero h1{letter-spacing:-1.5px}
 .hero p{font-size:16px}
@@ -187,9 +191,6 @@ section{padding:75px 6%}
 .stats{grid-template-columns:1fr}
 footer{flex-direction:column;align-items:flex-start}
 }
-[dir="rtl"] body{text-align:right}
-[dir="rtl"] .nav-links{direction:rtl}
-[dir="rtl"] .panel ul{padding-right:20px;padding-left:0}
 @media(prefers-reduced-motion:reduce){
 *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
 .reveal{opacity:1;transform:none}
@@ -198,15 +199,16 @@ footer{flex-direction:column;align-items:flex-start}
 </head>
 
 <body>
+
 <nav>
 <a class="logo" href="index.html">SYNTAX<span>.</span></a>
 <div class="nav-right">
 <div class="nav-links">
 <a href="#home" data-i18n="navHome">Home</a>
 <a href="#about" data-i18n="navAbout">About</a>
-<a href="#services" data-i18n="navServices">Services</a>
+<a href="#games" data-i18n="navGames">Our Games</a>
 <a href="#team" data-i18n="navTeam">Team</a>
-<a href="#pricing" data-i18n="navPricing">Pricing</a>
+<a href="#gamepasses" data-i18n="navGamepasses">Gamepasses</a>
 <a href="portfolio.html" data-i18n="navPortfolio">Portfolio</a>
 <a href="#contact" data-i18n="navContact">Contact</a>
 </div>
@@ -223,11 +225,11 @@ footer{flex-direction:column;align-items:flex-start}
 
 <header class="hero" id="home">
 <div class="hero-content">
-<div class="eyebrow" data-i18n="eyebrow">Independent Roblox Development Studio</div>
+<div class="eyebrow" data-i18n="eyebrow">Independent Roblox Game Studio</div>
 <h1 data-i18n="heroTitle">Building Worlds.<br><span>Creating Possibilities.</span></h1>
-<p data-i18n="heroText">We transform ambitious ideas into engaging Roblox experiences through development, creativity, and collaboration.</p>
+<p data-i18n="heroText">We create original Roblox games through creativity, innovation, and collaboration. Our goal is to build memorable experiences for players around the world.</p>
 <div class="actions">
-<a class="btn" href="#services" data-i18n="heroButton">Explore Our Services</a>
+<a class="btn" href="#games" data-i18n="heroButton">Explore Our Games</a>
 <a class="btn secondary" href="portfolio.html" data-i18n="portfolioButton">View Portfolio</a>
 </div>
 </div>
@@ -235,75 +237,79 @@ footer{flex-direction:column;align-items:flex-start}
 
 <section class="about-section" id="about">
 <div class="section-head reveal">
-<div class="kicker" data-i18n="aboutKicker">Who We Are</div>
+<div class="kicker" data-i18n="aboutKicker">WHO WE ARE</div>
 <h2 data-i18n="aboutTitle">A Studio Built Around Creativity</h2>
-<p data-i18n="aboutIntro">We bring ideas to life through thoughtful design, technical skill, and teamwork.</p>
+<p data-i18n="aboutIntro">We bring original ideas to life through game development, thoughtful design, and teamwork.</p>
 </div>
-<div class="about-grid">
+
+<div class="card-grid">
 <div class="panel reveal">
 <div class="panel-icon">✦</div>
 <h3 data-i18n="aboutCard1Title">Our Identity</h3>
-<p data-i18n="aboutCard1Text">Syntax Studios is an independent Roblox development studio focused on building quality digital experiences and helping creators bring their visions to life.</p>
+<p data-i18n="aboutCard1Text">Syntax Studios is an independent Roblox game development studio focused on creating original games and memorable digital experiences.</p>
 </div>
 <div class="panel reveal">
 <div class="panel-icon">◇</div>
 <h3 data-i18n="aboutCard2Title">Our Mission</h3>
-<p data-i18n="aboutCard2Text">We aim to deliver reliable, creative, and carefully developed work while maintaining clear communication with every client.</p>
+<p data-i18n="aboutCard2Text">We aim to create entertaining, creative, and carefully developed games that players can enjoy and remember.</p>
 </div>
 <div class="panel reveal">
 <div class="panel-icon">◎</div>
-<h3 data-i18n="aboutCard3Title">Our Approach</h3>
-<p data-i18n="aboutCard3Text">Every project begins with understanding the goal. We plan, develop, review, and refine our work with attention to detail.</p>
+<h3 data-i18n="aboutCard3Title">Our Vision</h3>
+<p data-i18n="aboutCard3Text">We want to grow a collection of original Roblox experiences and build a community around our games.</p>
 </div>
 </div>
+
 <div class="stats reveal">
 <div class="stat"><strong>4</strong><span data-i18n="statTeam">Studio leadership members</span></div>
-<div class="stat"><strong>4</strong><span data-i18n="statServices">Core service categories</span></div>
-<div class="stat"><strong>$30–160</strong><span data-i18n="statPricing">Standard project pricing (USD)</span></div>
+<div class="stat"><strong>4</strong><span data-i18n="statFocus">Game development focus areas</span></div>
+<div class="stat"><strong>∞</strong><span data-i18n="statIdeas">Ideas to explore</span></div>
 </div>
 </section>
 
-<section class="services-section" id="services">
+<section class="games-section" id="games">
 <div class="section-head reveal">
-<div class="kicker" data-i18n="servicesKicker">What We Do</div>
-<h2 data-i18n="servicesTitle">Our Services</h2>
-<p data-i18n="servicesIntro">Development support for Roblox projects, from individual assets to larger gameplay systems.</p>
+<div class="kicker" data-i18n="gamesKicker">WHAT WE CREATE</div>
+<h2 data-i18n="gamesTitle">Our Games</h2>
+<p data-i18n="gamesIntro">We create original Roblox games designed to bring players together through creativity, entertainment, and engaging gameplay.</p>
 </div>
-<div class="service-grid">
+
+<div class="card-grid">
 <div class="panel reveal">
-<div class="service-number">01 / DEVELOPMENT</div>
+<div class="game-number">01 / GAMEPLAY</div>
 <div class="panel-icon">⌘</div>
-<h3 data-i18n="service1Title">Roblox Scripting</h3>
-<p data-i18n="service1Text">Custom Luau scripts, gameplay mechanics, interactive systems, game logic, and optimization.</p>
+<h3 data-i18n="game1Title">Gameplay Development</h3>
+<p data-i18n="game1Text">We develop engaging gameplay mechanics, interactive systems, and unique experiences for our Roblox games.</p>
 </div>
 <div class="panel reveal">
-<div class="service-number">02 / CREATION</div>
+<div class="game-number">02 / WORLDS</div>
 <div class="panel-icon">◇</div>
-<h3 data-i18n="service2Title">3D Modeling</h3>
-<p data-i18n="service2Text">Custom models, props, environment assets, and 3D creations that complement your game's visual identity.</p>
+<h3 data-i18n="game2Title">World Building</h3>
+<p data-i18n="game2Text">We design immersive maps, environments, and locations that give every game its own identity.</p>
 </div>
 <div class="panel reveal">
-<div class="service-number">03 / DESIGN</div>
+<div class="game-number">03 / DESIGN</div>
 <div class="panel-icon">▦</div>
-<h3 data-i18n="service3Title">UI/UX Design</h3>
-<p data-i18n="service3Text">Clean interfaces, menus, HUDs, and user-friendly layouts that improve the player experience.</p>
+<h3 data-i18n="game3Title">Game Design</h3>
+<p data-i18n="game3Text">We create interfaces, progression systems, and game features that make playing enjoyable.</p>
 </div>
 <div class="panel reveal">
-<div class="service-number">04 / PRODUCTION</div>
+<div class="game-number">04 / PRODUCTION</div>
 <div class="panel-icon">△</div>
-<h3 data-i18n="service4Title">Game Development</h3>
-<p data-i18n="service4Text">Game concepts, map building, level design, gameplay planning, and complete Roblox experiences.</p>
+<h3 data-i18n="game4Title">Original Experiences</h3>
+<p data-i18n="game4Text">Our goal is to build original Roblox games with their own concepts, features, and communities.</p>
 </div>
 </div>
 </section>
 
 <section class="directory-section" id="team">
 <div class="section-head reveal">
-<div class="kicker" data-i18n="teamKicker">The People Behind The Studio</div>
+<div class="kicker" data-i18n="teamKicker">THE PEOPLE BEHIND THE STUDIO</div>
 <h2 data-i18n="teamTitle">Studio Directory</h2>
 <p data-i18n="teamIntro">Meet the leadership team responsible for guiding Syntax Studios.</p>
 </div>
-<div class="team-grid">
+
+<div class="card-grid">
 <div class="panel member reveal"><div class="avatar">A</div><h3>Arvo Crayon</h3><p class="role" data-i18n="roleFounder">Studio Owner & Founder</p></div>
 <div class="panel member reveal"><div class="avatar">H</div><h3>Herwig Crayon</h3><p class="role" data-i18n="roleLead">Studio Lead</p></div>
 <div class="panel member reveal"><div class="avatar">C</div><h3>Crystal Crayon</h3><p class="role" data-i18n="roleVice">Vice Studio Lead</p></div>
@@ -311,67 +317,53 @@ footer{flex-direction:column;align-items:flex-start}
 </div>
 </section>
 
-<section class="pricing-section" id="pricing">
+<section class="gamepasses-section" id="gamepasses">
 <div class="section-head reveal">
-<div class="kicker" data-i18n="pricingKicker">Clear & Flexible</div>
-<h2 data-i18n="pricingTitle">Our Pricing</h2>
-<p data-i18n="pricingIntro">Project pricing depends on complexity, requirements, and workload.</p>
-<div class="price">$30 – $160 USD</div>
-<p data-i18n="pricingCaption">Our standard project pricing range.</p>
+<div class="kicker" data-i18n="passKicker">EXCLUSIVE EXTRAS</div>
+<h2 data-i18n="passTitle">Gamepasses</h2>
+<p data-i18n="passIntro">Discover additional content and special perks for our Roblox games. Gamepasses will become available as our games are released.</p>
 </div>
-<div class="price-grid">
-<div class="panel reveal">
-<h3 data-i18n="basicTitle">Basic Projects</h3>
-<div class="price">$30 – $60</div>
-<ul>
-<li data-i18n="basic1">Small scripting tasks</li>
-<li data-i18n="basic2">Simple 3D models</li>
-<li data-i18n="basic3">Basic UI elements</li>
-<li data-i18n="basic4">Limited project scope</li>
-</ul>
+
+<div class="card-grid">
+<div class="panel pass-card reveal">
+<div class="panel-icon">★</div>
+<h3 data-i18n="pass1Title">Gamepass One</h3>
+<p data-i18n="pass1Text">Details and benefits will be announced soon.</p>
+<span class="status" data-i18n="pendingStatus">PENDING AVAILABILITY</span>
 </div>
-<div class="panel featured reveal">
-<div class="kicker" data-i18n="popular">POPULAR RANGE</div>
-<h3 data-i18n="standardTitle">Standard Projects</h3>
-<div class="price">$61 – $110</div>
-<ul>
-<li data-i18n="standard1">More involved scripting</li>
-<li data-i18n="standard2">Multiple assets or models</li>
-<li data-i18n="standard3">Custom UI designs</li>
-<li data-i18n="standard4">Moderate development work</li>
-</ul>
+<div class="panel pass-card featured reveal">
+<div class="panel-icon">✦</div>
+<h3 data-i18n="pass2Title">Gamepass Two</h3>
+<p data-i18n="pass2Text">More information will be revealed when this gamepass is released.</p>
+<span class="status" data-i18n="pendingStatus">PENDING AVAILABILITY</span>
 </div>
-<div class="panel reveal">
-<h3 data-i18n="advancedTitle">Advanced Projects</h3>
-<div class="price">$111 – $160</div>
-<ul>
-<li data-i18n="advanced1">Complex development tasks</li>
-<li data-i18n="advanced2">Advanced gameplay systems</li>
-<li data-i18n="advanced3">Detailed asset creation</li>
-<li data-i18n="advanced4">Larger project requirements</li>
-</ul>
+<div class="panel pass-card reveal">
+<div class="panel-icon">◆</div>
+<h3 data-i18n="pass3Title">Gamepass Three</h3>
+<p data-i18n="pass3Text">This gamepass is currently unavailable.</p>
+<span class="status out" data-i18n="stockStatus">OUT OF STOCK</span>
 </div>
 </div>
-<p style="text-align:center;color:var(--muted);font-size:13px;margin-top:30px" data-i18n="pricingNote">All quotations and transactions are in USD. Final pricing is agreed according to project scope.</p>
 </section>
 
 <section class="process-section" id="process">
 <div class="section-head reveal">
-<div class="kicker" data-i18n="processKicker">How We Work</div>
+<div class="kicker" data-i18n="processKicker">HOW WE CREATE</div>
 <h2 data-i18n="processTitle">Our Development Process</h2>
-<p data-i18n="processIntro">A clear workflow helps us turn ideas into finished projects.</p>
+<p data-i18n="processIntro">Every game begins with an idea and develops through planning, creation, and testing.</p>
 </div>
-<div class="process-grid">
-<div class="panel reveal"><div class="step">01</div><h3 data-i18n="step1Title">Consultation</h3><p data-i18n="step1Text">We discuss your ideas, goals, requirements, and budget.</p></div>
-<div class="panel reveal"><div class="step">02</div><h3 data-i18n="step2Title">Development</h3><p data-i18n="step2Text">Our team works on the agreed tasks and keeps communication open.</p></div>
-<div class="panel reveal"><div class="step">03</div><h3 data-i18n="step3Title">Review & Delivery</h3><p data-i18n="step3Text">We review the completed work and deliver the agreed files and assets.</p></div>
+
+<div class="card-grid">
+<div class="panel reveal"><div class="step">01</div><h3 data-i18n="step1Title">Concept</h3><p data-i18n="step1Text">We develop the initial idea, gameplay direction, and vision for each game.</p></div>
+<div class="panel reveal"><div class="step">02</div><h3 data-i18n="step2Title">Development</h3><p data-i18n="step2Text">We build the game world, systems, mechanics, and visual elements.</p></div>
+<div class="panel reveal"><div class="step">03</div><h3 data-i18n="step3Title">Testing & Release</h3><p data-i18n="step3Text">We test, improve, and prepare our games for players to experience.</p></div>
 </div>
 </section>
 
 <section class="cta" id="contact">
-<div class="kicker" data-i18n="contactKicker">Start A Conversation</div>
-<h2 data-i18n="contactTitle">Let's Build Something Together.</h2>
-<p data-i18n="contactText">Have a project in mind or need development assistance? Contact our team and tell us what you're planning.</p>
+<div class="kicker" data-i18n="contactKicker">STAY CONNECTED</div>
+<h2 data-i18n="contactTitle">Join the Syntax Community.</h2>
+<p data-i18n="contactText">Follow Syntax Studios for updates about our Roblox games, upcoming releases, and future developments.</p>
 <div class="actions" style="justify-content:center">
 <a class="btn" href="https://discord.gg/twabEPQxqX" target="_blank" rel="noopener noreferrer" data-i18n="discordButton">Join Our Discord</a>
 <a class="btn secondary" href="portfolio.html" data-i18n="contactPortfolio">Explore Our Portfolio</a>
@@ -380,185 +372,185 @@ footer{flex-direction:column;align-items:flex-start}
 
 <footer>
 <div><strong>SYNTAX STUDIOS.</strong><br><span data-i18n="footerTag">Building Worlds. Creating Possibilities.</span></div>
-<div>Roblox Development · Scripting · Design</div>
+<div>Roblox Game Development · Original Experiences</div>
 <div>© 2026 Syntax Studios. <span data-i18n="rights">All rights reserved.</span></div>
 </footer>
 
 <script>
-const translations = {
+const translations={
 en:{
-navHome:"Home",navAbout:"About",navServices:"Services",navTeam:"Team",navPricing:"Pricing",navPortfolio:"Portfolio",navContact:"Contact",
-eyebrow:"Independent Roblox Development Studio",
+navHome:"Home",navAbout:"About",navGames:"Our Games",navTeam:"Team",navGamepasses:"Gamepasses",navPortfolio:"Portfolio",navContact:"Contact",
+eyebrow:"Independent Roblox Game Studio",
 heroTitle:'Building Worlds.<br><span>Creating Possibilities.</span>',
-heroText:"We transform ambitious ideas into engaging Roblox experiences through development, creativity, and collaboration.",
-heroButton:"Explore Our Services",portfolioButton:"View Portfolio",
-aboutKicker:"Who We Are",aboutTitle:"A Studio Built Around Creativity",aboutIntro:"We bring ideas to life through thoughtful design, technical skill, and teamwork.",
-aboutCard1Title:"Our Identity",aboutCard1Text:"Syntax Studios is an independent Roblox development studio focused on building quality digital experiences and helping creators bring their visions to life.",
-aboutCard2Title:"Our Mission",aboutCard2Text:"We aim to deliver reliable, creative, and carefully developed work while maintaining clear communication with every client.",
-aboutCard3Title:"Our Approach",aboutCard3Text:"Every project begins with understanding the goal. We plan, develop, review, and refine our work with attention to detail.",
-statTeam:"Studio leadership members",statServices:"Core service categories",statPricing:"Standard project pricing (USD)",
-servicesKicker:"What We Do",servicesTitle:"Our Services",servicesIntro:"Development support for Roblox projects, from individual assets to larger gameplay systems.",
-service1Title:"Roblox Scripting",service1Text:"Custom Luau scripts, gameplay mechanics, interactive systems, game logic, and optimization.",
-service2Title:"3D Modeling",service2Text:"Custom models, props, environment assets, and 3D creations that complement your game's visual identity.",
-service3Title:"UI/UX Design",service3Text:"Clean interfaces, menus, HUDs, and user-friendly layouts that improve the player experience.",
-service4Title:"Game Development",service4Text:"Game concepts, map building, level design, gameplay planning, and complete Roblox experiences.",
-teamKicker:"The People Behind The Studio",teamTitle:"Studio Directory",teamIntro:"Meet the leadership team responsible for guiding Syntax Studios.",
+heroText:"We create original Roblox games through creativity, innovation, and collaboration. Our goal is to build memorable experiences for players around the world.",
+heroButton:"Explore Our Games",portfolioButton:"View Portfolio",
+aboutKicker:"WHO WE ARE",aboutTitle:"A Studio Built Around Creativity",aboutIntro:"We bring original ideas to life through game development, thoughtful design, and teamwork.",
+aboutCard1Title:"Our Identity",aboutCard1Text:"Syntax Studios is an independent Roblox game development studio focused on creating original games and memorable digital experiences.",
+aboutCard2Title:"Our Mission",aboutCard2Text:"We aim to create entertaining, creative, and carefully developed games that players can enjoy and remember.",
+aboutCard3Title:"Our Vision",aboutCard3Text:"We want to grow a collection of original Roblox experiences and build a community around our games.",
+statTeam:"Studio leadership members",statFocus:"Game development focus areas",statIdeas:"Ideas to explore",
+gamesKicker:"WHAT WE CREATE",gamesTitle:"Our Games",gamesIntro:"We create original Roblox games designed to bring players together through creativity, entertainment, and engaging gameplay.",
+game1Title:"Gameplay Development",game1Text:"We develop engaging gameplay mechanics, interactive systems, and unique experiences for our Roblox games.",
+game2Title:"World Building",game2Text:"We design immersive maps, environments, and locations that give every game its own identity.",
+game3Title:"Game Design",game3Text:"We create interfaces, progression systems, and game features that make playing enjoyable.",
+game4Title:"Original Experiences",game4Text:"Our goal is to build original Roblox games with their own concepts, features, and communities.",
+teamKicker:"THE PEOPLE BEHIND THE STUDIO",teamTitle:"Studio Directory",teamIntro:"Meet the leadership team responsible for guiding Syntax Studios.",
 roleFounder:"Studio Owner & Founder",roleLead:"Studio Lead",roleVice:"Vice Studio Lead",roleManager:"Studio Manager",
-pricingKicker:"Clear & Flexible",pricingTitle:"Our Pricing",pricingIntro:"Project pricing depends on complexity, requirements, and workload.",pricingCaption:"Our standard project pricing range.",
-basicTitle:"Basic Projects",basic1:"Small scripting tasks",basic2:"Simple 3D models",basic3:"Basic UI elements",basic4:"Limited project scope",
-standardTitle:"Standard Projects",standard1:"More involved scripting",standard2:"Multiple assets or models",standard3:"Custom UI designs",standard4:"Moderate development work",
-advancedTitle:"Advanced Projects",advanced1:"Complex development tasks",advanced2:"Advanced gameplay systems",advanced3:"Detailed asset creation",advanced4:"Larger project requirements",popular:"POPULAR RANGE",
-pricingNote:"All quotations and transactions are in USD. Final pricing is agreed according to project scope.",
-processKicker:"How We Work",processTitle:"Our Development Process",processIntro:"A clear workflow helps us turn ideas into finished projects.",
-step1Title:"Consultation",step1Text:"We discuss your ideas, goals, requirements, and budget.",
-step2Title:"Development",step2Text:"Our team works on the agreed tasks and keeps communication open.",
-step3Title:"Review & Delivery",step3Text:"We review the completed work and deliver the agreed files and assets.",
-contactKicker:"Start A Conversation",contactTitle:"Let's Build Something Together.",contactText:"Have a project in mind or need development assistance? Contact our team and tell us what you're planning.",
+passKicker:"EXCLUSIVE EXTRAS",passTitle:"Gamepasses",passIntro:"Discover additional content and special perks for our Roblox games. Gamepasses will become available as our games are released.",
+pass1Title:"Gamepass One",pass1Text:"Details and benefits will be announced soon.",
+pass2Title:"Gamepass Two",pass2Text:"More information will be revealed when this gamepass is released.",
+pass3Title:"Gamepass Three",pass3Text:"This gamepass is currently unavailable.",
+pendingStatus:"PENDING AVAILABILITY",stockStatus:"OUT OF STOCK",
+processKicker:"HOW WE CREATE",processTitle:"Our Development Process",processIntro:"Every game begins with an idea and develops through planning, creation, and testing.",
+step1Title:"Concept",step1Text:"We develop the initial idea, gameplay direction, and vision for each game.",
+step2Title:"Development",step2Text:"We build the game world, systems, mechanics, and visual elements.",
+step3Title:"Testing & Release",step3Text:"We test, improve, and prepare our games for players to experience.",
+contactKicker:"STAY CONNECTED",contactTitle:"Join the Syntax Community.",contactText:"Follow Syntax Studios for updates about our Roblox games, upcoming releases, and future developments.",
 discordButton:"Join Our Discord",contactPortfolio:"Explore Our Portfolio",footerTag:"Building Worlds. Creating Possibilities.",rights:"All rights reserved."
 },
 zh:{
-navHome:"首页",navAbout:"关于我们",navServices:"服务",navTeam:"团队",navPricing:"价格",navPortfolio:"作品集",navContact:"联系我们",
-eyebrow:"独立 Roblox 游戏开发工作室",heroTitle:'构建世界。<br><span>创造无限可能。</span>',
-heroText:"我们通过开发、创意与合作，将宏大的想法转化为精彩的 Roblox 体验。",
-heroButton:"查看服务",portfolioButton:"查看作品集",
-aboutKicker:"关于我们",aboutTitle:"以创意为核心的工作室",aboutIntro:"我们通过用心的设计、技术能力和团队合作实现创意。",
-aboutCard1Title:"我们的身份",aboutCard1Text:"Syntax Studios 是一家独立的 Roblox 开发工作室，专注于打造优质数字体验，帮助创作者实现愿景。",
-aboutCard2Title:"我们的使命",aboutCard2Text:"我们致力于提供可靠、有创意且精心开发的作品，并与每位客户保持清晰沟通。",
-aboutCard3Title:"我们的方式",aboutCard3Text:"每个项目都从理解目标开始。我们认真规划、开发、审查并完善作品。",
-statTeam:"工作室管理成员",statServices:"核心服务类别",statPricing:"标准项目价格（美元）",
-servicesKicker:"我们的工作",servicesTitle:"我们的服务",servicesIntro:"为 Roblox 项目提供开发支持，从单个资产到大型游戏系统。",
-service1Title:"Roblox 脚本开发",service1Text:"定制 Luau 脚本、游戏机制、互动系统、游戏逻辑和优化。",
-service2Title:"3D 建模",service2Text:"定制模型、道具、环境资产以及符合游戏视觉风格的 3D 作品。",
-service3Title:"UI/UX 设计",service3Text:"简洁的界面、菜单、HUD 和易于使用的布局，提升玩家体验。",
-service4Title:"游戏开发",service4Text:"游戏概念、地图建造、关卡设计、玩法规划和完整 Roblox 体验。",
+navHome:"首页",navAbout:"关于",navGames:"我们的游戏",navTeam:"团队",navGamepasses:"游戏通行证",navPortfolio:"作品集",navContact:"联系我们",
+eyebrow:"独立 Roblox 游戏工作室",heroTitle:'构建世界。<br><span>创造无限可能。</span>',
+heroText:"我们通过创意、创新与合作打造原创 Roblox 游戏，为世界各地的玩家创造难忘的体验。",
+heroButton:"探索我们的游戏",portfolioButton:"查看作品集",
+aboutKicker:"关于我们",aboutTitle:"以创意为核心的工作室",aboutIntro:"我们通过游戏开发、精心设计和团队合作实现原创想法。",
+aboutCard1Title:"我们的身份",aboutCard1Text:"Syntax Studios 是一家独立 Roblox 游戏开发工作室，专注于创作原创游戏和令人难忘的数字体验。",
+aboutCard2Title:"我们的使命",aboutCard2Text:"我们希望创造有趣、有创意且经过精心开发的游戏。",
+aboutCard3Title:"我们的愿景",aboutCard3Text:"我们希望不断扩展原创 Roblox 游戏，并围绕游戏建立社区。",
+statTeam:"工作室管理成员",statFocus:"游戏开发重点领域",statIdeas:"等待探索的创意",
+gamesKicker:"我们的创作",gamesTitle:"我们的游戏",gamesIntro:"我们创作原创 Roblox 游戏，通过创意、娱乐和精彩玩法让玩家聚在一起。",
+game1Title:"玩法开发",game1Text:"我们为 Roblox 游戏开发有趣的游戏机制、互动系统和独特体验。",
+game2Title:"世界构建",game2Text:"我们设计沉浸式地图、环境和地点，让每款游戏都有自己的特色。",
+game3Title:"游戏设计",game3Text:"我们制作界面、成长系统和有趣的游戏功能。",
+game4Title:"原创体验",game4Text:"我们的目标是打造拥有独特概念、功能和玩家社区的原创 Roblox 游戏。",
 teamKicker:"工作室背后的团队",teamTitle:"工作室成员",teamIntro:"认识负责带领 Syntax Studios 的管理团队。",
 roleFounder:"工作室创办人兼所有者",roleLead:"工作室主管",roleVice:"副工作室主管",roleManager:"工作室经理",
-pricingKicker:"清晰灵活",pricingTitle:"我们的价格",pricingIntro:"项目价格取决于复杂程度、需求和工作量。",pricingCaption:"标准项目价格范围。",
-basicTitle:"基础项目",basic1:"小型脚本任务",basic2:"简单 3D 模型",basic3:"基础 UI 元素",basic4:"有限的项目范围",
-standardTitle:"标准项目",standard1:"较复杂的脚本开发",standard2:"多个资产或模型",standard3:"定制 UI 设计",standard4:"中等规模开发工作",
-advancedTitle:"高级项目",advanced1:"复杂开发任务",advanced2:"高级游戏系统",advanced3:"精细资产制作",advanced4:"大型项目需求",popular:"热门价格范围",
-pricingNote:"所有报价和交易均以美元计算。最终价格根据项目范围协商确定。",
-processKicker:"我们的工作方式",processTitle:"开发流程",processIntro:"清晰的工作流程帮助我们将想法变成完整项目。",
-step1Title:"沟通咨询",step1Text:"我们讨论您的想法、目标、需求和预算。",
-step2Title:"开发制作",step2Text:"团队执行约定的任务，并保持沟通。",
-step3Title:"审核与交付",step3Text:"我们检查完成的作品，并交付约定的文件和资产。",
-contactKicker:"开始交流",contactTitle:"让我们一起创造。",contactText:"有项目想法或需要开发协助？联系我们，告诉我们您的计划。",
-discordButton:"加入 Discord",contactPortfolio:"查看作品集",footerTag:"构建世界，创造无限可能。",rights:"版权所有。"
+passKicker:"专属额外内容",passTitle:"游戏通行证",passIntro:"探索 Roblox 游戏中的额外内容和特殊福利。游戏通行证将在游戏发布后陆续推出。",
+pass1Title:"游戏通行证一",pass1Text:"详情和福利即将公布。",
+pass2Title:"游戏通行证二",pass2Text:"该通行证发布时将公布更多信息。",
+pass3Title:"游戏通行证三",pass3Text:"此通行证目前无法使用。",
+pendingStatus:"等待开放",stockStatus:"暂无库存",
+processKicker:"我们的创作方式",processTitle:"开发流程",processIntro:"每款游戏都从一个想法开始，并通过规划、创作和测试逐步完成。",
+step1Title:"构思",step1Text:"我们制定游戏的初始想法、玩法方向和愿景。",
+step2Title:"开发",step2Text:"我们创建游戏世界、系统、机制和视觉元素。",
+step3Title:"测试与发布",step3Text:"我们测试、改进并准备游戏，让玩家体验。",
+contactKicker:"保持联系",contactTitle:"加入 Syntax 社区。",contactText:"关注 Syntax Studios，了解 Roblox 游戏、即将推出的作品和未来开发动态。",
+discordButton:"加入 Discord",contactPortfolio:"探索作品集",footerTag:"构建世界，创造无限可能。",rights:"版权所有。"
 },
 hak:{
-navHome:"Keu",navAbout:"關於",navServices:"服務",navTeam:"團隊",navPricing:"價錢",navPortfolio:"作品集",navContact:"聯絡",
-eyebrow:"獨立 Roblox 開發工作室",heroTitle:'起造世界。<br><span>創造可能。</span>',
-heroText:"𠊎等用開發、創意摎合作，分大膽个想法變做精彩个 Roblox 體驗。",
-heroButton:"看服務",portfolioButton:"看作品集",
-aboutKicker:"關於𠊎等",aboutTitle:"用創意來做核心个工作室",aboutIntro:"𠊎等用細心个設計、技術摎團隊合作來實現想法。",
-aboutCard1Title:"𠊎等个身份",aboutCard1Text:"Syntax Studios 係一間獨立个 Roblox 開發工作室，專心做優質个數位體驗，幫創作者實現佢兜个想法。",
-aboutCard2Title:"𠊎等个使命",aboutCard2Text:"𠊎等希望提供可靠、有創意、認真開發个作品，摎每個客戶保持清楚个溝通。",
-aboutCard3Title:"𠊎等个方法",aboutCard3Text:"每個專案都從了解目標開始。𠊎等認真規劃、開發、檢查摎改善作品。",
-statTeam:"工作室管理成員",statServices:"主要服務種類",statPricing:"標準專案價錢（美元）",
-servicesKicker:"𠊎等做麼个",servicesTitle:"𠊎等个服務",servicesIntro:"為 Roblox 專案提供開發協助，從單獨資產到大型遊戲系統。",
-service1Title:"Roblox 腳本開發",service1Text:"客製化 Luau 腳本、遊戲機制、互動系統、遊戲邏輯摎最佳化。",
-service2Title:"3D 建模",service2Text:"客製模型、道具、環境資產摎符合遊戲風格个 3D 作品。",
-service3Title:"UI/UX 設計",service3Text:"清楚个介面、選單、HUD 摎方便玩家使用个版面。",
-service4Title:"遊戲開發",service4Text:"遊戲概念、地圖製作、關卡設計、玩法規劃摎完整 Roblox 體驗。",
+navHome:"Keu",navAbout:"關於",navGames:"𠊎等个遊戲",navTeam:"團隊",navGamepasses:"遊戲通行證",navPortfolio:"作品集",navContact:"聯絡",
+eyebrow:"獨立 Roblox 遊戲工作室",heroTitle:'起造世界。<br><span>創造可能。</span>',
+heroText:"𠊎等用創意、創新摎合作來創造原創 Roblox 遊戲，分世界各地个玩家有難忘个體驗。",
+heroButton:"看𠊎等个遊戲",portfolioButton:"看作品集",
+aboutKicker:"關於𠊎等",aboutTitle:"用創意來做核心个工作室",aboutIntro:"𠊎等用遊戲開發、細心設計摎團隊合作來實現原創想法。",
+aboutCard1Title:"𠊎等个身份",aboutCard1Text:"Syntax Studios 係一間獨立个 Roblox 遊戲開發工作室，專心創造原創遊戲摎難忘个數位體驗。",
+aboutCard2Title:"𠊎等个使命",aboutCard2Text:"𠊎等希望創造好玩、有創意摎認真開發个遊戲。",
+aboutCard3Title:"𠊎等个願景",aboutCard3Text:"𠊎等希望增加原創 Roblox 遊戲，摎玩家建立社群。",
+statTeam:"工作室管理成員",statFocus:"遊戲開發重點",statIdeas:"等待探索个想法",
+gamesKicker:"𠊎等創造个東西",gamesTitle:"𠊎等个遊戲",gamesIntro:"𠊎等創造原創 Roblox 遊戲，用創意、娛樂摎好玩个玩法分玩家聚在共下。",
+game1Title:"遊戲玩法開發",game1Text:"𠊎等為 Roblox 遊戲開發好玩个遊戲機制摎互動系統。",
+game2Title:"世界建造",game2Text:"𠊎等設計地圖、環境摎地點，分每隻遊戲有自家个特色。",
+game3Title:"遊戲設計",game3Text:"𠊎等製作介面、進度系統摎好玩个遊戲功能。",
+game4Title:"原創體驗",game4Text:"𠊎等个目標係創造有自家概念摎特色个 Roblox 遊戲。",
 teamKicker:"工作室背後个團隊",teamTitle:"工作室名單",teamIntro:"認識帶領 Syntax Studios 个管理團隊。",
 roleFounder:"工作室創辦人摎所有者",roleLead:"工作室主管",roleVice:"副工作室主管",roleManager:"工作室經理",
-pricingKicker:"清楚摎有彈性",pricingTitle:"𠊎等个價錢",pricingIntro:"專案價錢看複雜程度、需求摎工作量。",pricingCaption:"標準專案價錢範圍。",
-basicTitle:"基本專案",basic1:"簡單腳本工作",basic2:"簡單 3D 模型",basic3:"基本 UI 元素",basic4:"有限个專案範圍",
-standardTitle:"標準專案",standard1:"較複雜个腳本",standard2:"多個資產或模型",standard3:"客製 UI 設計",standard4:"中等開發工作",
-advancedTitle:"進階專案",advanced1:"複雜開發工作",advanced2:"進階遊戲系統",advanced3:"詳細資產製作",advanced4:"較大型个專案需求",popular:"熱門價錢範圍",
-pricingNote:"所有報價摎交易都用美元。最後價錢照專案範圍協議。",
-processKicker:"𠊎等仰般做",processTitle:"開發流程",processIntro:"清楚个工作流程幫𠊎等將想法變做完成个專案。",
-step1Title:"討論",step1Text:"𠊎等討論你个想法、目標、需求摎預算。",
-step2Title:"開發",step2Text:"團隊做約定个工作，並保持溝通。",
-step3Title:"檢查摎交付",step3Text:"𠊎等檢查完成个作品，交付約定个檔案摎資產。",
-contactKicker:"開始聯絡",contactTitle:"𠊎等共下來創造。",contactText:"有專案想法抑係需要開發協助？聯絡𠊎等，講你个計畫。",
+passKicker:"專屬額外內容",passTitle:"遊戲通行證",passIntro:"探索𠊎等 Roblox 遊戲个額外內容摎特別福利。遊戲發布後會陸續推出。",
+pass1Title:"遊戲通行證一",pass1Text:"詳細內容摎福利過一兜仔公布。",
+pass2Title:"遊戲通行證二",pass2Text:"發布時會公布更多資訊。",
+pass3Title:"遊戲通行證三",pass3Text:"這個通行證目前無法使用。",
+pendingStatus:"等待開放",stockStatus:"無庫存",
+processKicker:"𠊎等仰般創造",processTitle:"開發流程",processIntro:"每隻遊戲都從一個想法開始，經過規劃、製作摎測試。",
+step1Title:"構思",step1Text:"𠊎等規劃遊戲个初步想法、玩法摎願景。",
+step2Title:"開發",step2Text:"𠊎等建立遊戲世界、系統、機制摎視覺元素。",
+step3Title:"測試摎發布",step3Text:"𠊎等測試、改善摎準備遊戲分玩家體驗。",
+contactKicker:"保持聯絡",contactTitle:"加入 Syntax 社群。",contactText:"關注 Syntax Studios，了解 Roblox 遊戲、即將推出个作品摎未來開發消息。",
 discordButton:"加入 Discord",contactPortfolio:"看作品集",footerTag:"起造世界，創造可能。",rights:"版權所有。"
 },
 es:{
-navHome:"Inicio",navAbout:"Nosotros",navServices:"Servicios",navTeam:"Equipo",navPricing:"Precios",navPortfolio:"Portafolio",navContact:"Contacto",
-eyebrow:"Estudio independiente de desarrollo de Roblox",heroTitle:'Construimos mundos.<br><span>Creamos posibilidades.</span>',
-heroText:"Transformamos ideas ambiciosas en experiencias atractivas de Roblox mediante desarrollo, creatividad y colaboración.",
-heroButton:"Ver servicios",portfolioButton:"Ver portafolio",
-aboutKicker:"Quiénes somos",aboutTitle:"Un estudio basado en la creatividad",aboutIntro:"Damos vida a las ideas mediante diseño cuidadoso, habilidades técnicas y trabajo en equipo.",
-aboutCard1Title:"Nuestra identidad",aboutCard1Text:"Syntax Studios es un estudio independiente de desarrollo de Roblox dedicado a crear experiencias digitales de calidad y ayudar a los creadores a realizar sus proyectos.",
-aboutCard2Title:"Nuestra misión",aboutCard2Text:"Buscamos ofrecer trabajo creativo, fiable y cuidadosamente desarrollado, manteniendo una comunicación clara con cada cliente.",
-aboutCard3Title:"Nuestro enfoque",aboutCard3Text:"Cada proyecto comienza por comprender el objetivo. Planificamos, desarrollamos, revisamos y mejoramos cada detalle.",
-statTeam:"Miembros del equipo directivo",statServices:"Categorías principales de servicios",statPricing:"Precio estándar del proyecto (USD)",
-servicesKicker:"Lo que hacemos",servicesTitle:"Nuestros servicios",servicesIntro:"Apoyo de desarrollo para proyectos de Roblox, desde recursos individuales hasta sistemas de juego completos.",
-service1Title:"Programación de Roblox",service1Text:"Scripts personalizados en Luau, mecánicas de juego, sistemas interactivos, lógica y optimización.",
-service2Title:"Modelado 3D",service2Text:"Modelos personalizados, objetos, recursos de entorno y creaciones 3D para la identidad visual de tu juego.",
-service3Title:"Diseño UI/UX",service3Text:"Interfaces claras, menús, HUD y diseños fáciles de usar que mejoran la experiencia del jugador.",
-service4Title:"Desarrollo de juegos",service4Text:"Conceptos de juego, construcción de mapas, diseño de niveles y planificación de experiencias completas.",
-teamKicker:"Las personas detrás del estudio",teamTitle:"Directorio del estudio",teamIntro:"Conoce al equipo directivo de Syntax Studios.",
+navHome:"Inicio",navAbout:"Nosotros",navGames:"Nuestros juegos",navTeam:"Equipo",navGamepasses:"Pases de juego",navPortfolio:"Portafolio",navContact:"Contacto",
+eyebrow:"Estudio independiente de juegos de Roblox",heroTitle:'Construimos mundos.<br><span>Creamos posibilidades.</span>',
+heroText:"Creamos juegos originales de Roblox mediante creatividad, innovación y colaboración. Nuestro objetivo es ofrecer experiencias memorables.",
+heroButton:"Explorar nuestros juegos",portfolioButton:"Ver portafolio",
+aboutKicker:"QUIÉNES SOMOS",aboutTitle:"Un estudio basado en la creatividad",aboutIntro:"Damos vida a ideas originales mediante el desarrollo de juegos, el diseño y el trabajo en equipo.",
+aboutCard1Title:"Nuestra identidad",aboutCard1Text:"Syntax Studios es un estudio independiente de desarrollo de juegos de Roblox dedicado a crear juegos originales y experiencias digitales memorables.",
+aboutCard2Title:"Nuestra misión",aboutCard2Text:"Buscamos crear juegos entretenidos, creativos y cuidadosamente desarrollados.",
+aboutCard3Title:"Nuestra visión",aboutCard3Text:"Queremos ampliar nuestra colección de experiencias originales y crear una comunidad en torno a nuestros juegos.",
+statTeam:"Miembros del equipo directivo",statFocus:"Áreas de desarrollo de juegos",statIdeas:"Ideas por explorar",
+gamesKicker:"LO QUE CREAMOS",gamesTitle:"Nuestros juegos",gamesIntro:"Creamos juegos originales de Roblox que reúnen a los jugadores mediante creatividad, entretenimiento y diversión.",
+game1Title:"Desarrollo de jugabilidad",game1Text:"Desarrollamos mecánicas atractivas, sistemas interactivos y experiencias únicas para nuestros juegos.",
+game2Title:"Creación de mundos",game2Text:"Diseñamos mapas y entornos inmersivos que dan identidad a cada juego.",
+game3Title:"Diseño de juegos",game3Text:"Creamos interfaces, sistemas de progreso y funciones que hacen que jugar sea divertido.",
+game4Title:"Experiencias originales",game4Text:"Nuestro objetivo es crear juegos originales de Roblox con conceptos, funciones y comunidades propias.",
+teamKicker:"LAS PERSONAS DETRÁS DEL ESTUDIO",teamTitle:"Directorio del estudio",teamIntro:"Conoce al equipo directivo de Syntax Studios.",
 roleFounder:"Propietario y fundador",roleLead:"Director del estudio",roleVice:"Subdirector del estudio",roleManager:"Gerente del estudio",
-pricingKicker:"Claro y flexible",pricingTitle:"Nuestros precios",pricingIntro:"El precio depende de la complejidad, los requisitos y el trabajo necesario.",pricingCaption:"Nuestro rango de precios estándar.",
-basicTitle:"Proyectos básicos",basic1:"Tareas pequeñas de programación",basic2:"Modelos 3D sencillos",basic3:"Elementos básicos de interfaz",basic4:"Alcance limitado",
-standardTitle:"Proyectos estándar",standard1:"Programación más avanzada",standard2:"Varios recursos o modelos",standard3:"Diseños de interfaz personalizados",standard4:"Trabajo de desarrollo moderado",
-advancedTitle:"Proyectos avanzados",advanced1:"Tareas complejas de desarrollo",advanced2:"Sistemas de juego avanzados",advanced3:"Creación detallada de recursos",advanced4:"Requisitos de proyectos grandes",popular:"RANGO POPULAR",
-pricingNote:"Todos los presupuestos y pagos se realizan en USD. El precio final se acuerda según el alcance del proyecto.",
-processKicker:"Cómo trabajamos",processTitle:"Nuestro proceso de desarrollo",processIntro:"Un flujo de trabajo claro convierte las ideas en proyectos terminados.",
-step1Title:"Consulta",step1Text:"Hablamos sobre tus ideas, objetivos, requisitos y presupuesto.",
-step2Title:"Desarrollo",step2Text:"Nuestro equipo realiza las tareas acordadas y mantiene la comunicación.",
-step3Title:"Revisión y entrega",step3Text:"Revisamos el trabajo terminado y entregamos los archivos y recursos acordados.",
-contactKicker:"Empecemos a hablar",contactTitle:"Construyamos algo juntos.",contactText:"¿Tienes un proyecto en mente o necesitas ayuda de desarrollo? Contacta con nuestro equipo.",
+passKicker:"CONTENIDO EXCLUSIVO",passTitle:"Pases de juego",passIntro:"Descubre contenido adicional y ventajas especiales para nuestros juegos. Los pases estarán disponibles conforme se publiquen nuestros juegos.",
+pass1Title:"Pase de juego uno",pass1Text:"Los detalles y beneficios se anunciarán pronto.",
+pass2Title:"Pase de juego dos",pass2Text:"Se revelará más información cuando se publique.",
+pass3Title:"Pase de juego tres",pass3Text:"Este pase no está disponible actualmente.",
+pendingStatus:"PENDIENTE DE DISPONIBILIDAD",stockStatus:"AGOTADO",
+processKicker:"CÓMO CREAMOS",processTitle:"Nuestro proceso de desarrollo",processIntro:"Cada juego comienza con una idea y se desarrolla mediante planificación, creación y pruebas.",
+step1Title:"Concepto",step1Text:"Desarrollamos la idea inicial, la dirección del juego y su visión.",
+step2Title:"Desarrollo",step2Text:"Construimos el mundo, los sistemas, las mecánicas y los elementos visuales.",
+step3Title:"Pruebas y lanzamiento",step3Text:"Probamos, mejoramos y preparamos nuestros juegos para los jugadores.",
+contactKicker:"MANTENTE EN CONTACTO",contactTitle:"Únete a la comunidad Syntax.",contactText:"Sigue a Syntax Studios para recibir novedades sobre nuestros juegos, próximos lanzamientos y desarrollos futuros.",
 discordButton:"Únete a Discord",contactPortfolio:"Explorar portafolio",footerTag:"Construimos mundos. Creamos posibilidades.",rights:"Todos los derechos reservados."
 },
 fa:{
-navHome:"خانه",navAbout:"درباره ما",navServices:"خدمات",navTeam:"تیم",navPricing:"قیمت‌ها",navPortfolio:"نمونه‌کارها",navContact:"تماس",
-eyebrow:"استودیوی مستقل توسعه بازی روبلاکس",heroTitle:'جهان می‌سازیم.<br><span>امکانات خلق می‌کنیم.</span>',
-heroText:"ما ایده‌های بزرگ را با توسعه، خلاقیت و همکاری به تجربه‌های جذاب روبلاکس تبدیل می‌کنیم.",
-heroButton:"مشاهده خدمات",portfolioButton:"مشاهده نمونه‌کارها",
-aboutKicker:"ما که هستیم",aboutTitle:"استودیویی بر پایه خلاقیت",aboutIntro:"با طراحی دقیق، مهارت فنی و کار گروهی به ایده‌ها جان می‌بخشیم.",
-aboutCard1Title:"هویت ما",aboutCard1Text:"Syntax Studios یک استودیوی مستقل توسعه روبلاکس است که بر ساخت تجربه‌های دیجیتال باکیفیت تمرکز دارد.",
-aboutCard2Title:"ماموریت ما",aboutCard2Text:"هدف ما ارائه کار خلاقانه، قابل اعتماد و دقیق همراه با ارتباط شفاف با هر مشتری است.",
-aboutCard3Title:"روش ما",aboutCard3Text:"هر پروژه با درک هدف آغاز می‌شود. ما برنامه‌ریزی، توسعه، بررسی و اصلاح را با دقت انجام می‌دهیم.",
-statTeam:"اعضای مدیریت استودیو",statServices:"دسته‌های اصلی خدمات",statPricing:"قیمت استاندارد پروژه (دلار)",
-servicesKicker:"فعالیت ما",servicesTitle:"خدمات ما",servicesIntro:"پشتیبانی توسعه پروژه‌های روبلاکس، از دارایی‌های جداگانه تا سیستم‌های بزرگ بازی.",
-service1Title:"برنامه‌نویسی روبلاکس",service1Text:"اسکریپت‌های Luau سفارشی، مکانیک بازی، سیستم‌های تعاملی، منطق بازی و بهینه‌سازی.",
-service2Title:"مدل‌سازی سه‌بعدی",service2Text:"مدل‌ها، وسایل، دارایی‌های محیطی و آثار سه‌بعدی سفارشی.",
-service3Title:"طراحی رابط کاربری",service3Text:"رابط‌ها، منوها، HUD و چیدمان‌های ساده برای بهبود تجربه بازیکن.",
-service4Title:"توسعه بازی",service4Text:"ایده‌های بازی، ساخت نقشه، طراحی مراحل و برنامه‌ریزی تجربه‌های کامل روبلاکس.",
+navHome:"خانه",navAbout:"درباره ما",navGames:"بازی‌های ما",navTeam:"تیم",navGamepasses:"گیم‌پس‌ها",navPortfolio:"نمونه‌کارها",navContact:"تماس",
+eyebrow:"استودیوی مستقل بازی‌سازی روبلاکس",heroTitle:'جهان می‌سازیم.<br><span>امکانات خلق می‌کنیم.</span>',
+heroText:"ما با خلاقیت، نوآوری و همکاری بازی‌های اختصاصی روبلاکس می‌سازیم تا تجربه‌هایی به‌یادماندنی برای بازیکنان ایجاد کنیم.",
+heroButton:"مشاهده بازی‌ها",portfolioButton:"مشاهده نمونه‌کارها",
+aboutKicker:"ما که هستیم",aboutTitle:"استودیویی بر پایه خلاقیت",aboutIntro:"ما ایده‌های جدید را با توسعه بازی، طراحی دقیق و کار گروهی به واقعیت تبدیل می‌کنیم.",
+aboutCard1Title:"هویت ما",aboutCard1Text:"Syntax Studios یک استودیوی مستقل توسعه بازی روبلاکس است که بر ساخت بازی‌های اختصاصی و تجربه‌های دیجیتال ماندگار تمرکز دارد.",
+aboutCard2Title:"ماموریت ما",aboutCard2Text:"هدف ما ساخت بازی‌های سرگرم‌کننده، خلاقانه و باکیفیت است.",
+aboutCard3Title:"چشم‌انداز ما",aboutCard3Text:"می‌خواهیم مجموعه‌ای از بازی‌های اختصاصی روبلاکس بسازیم و جامعه‌ای پیرامون آن‌ها شکل دهیم.",
+statTeam:"اعضای مدیریت استودیو",statFocus:"حوزه‌های توسعه بازی",statIdeas:"ایده‌های قابل بررسی",
+gamesKicker:"آنچه می‌سازیم",gamesTitle:"بازی‌های ما",gamesIntro:"ما بازی‌های اختصاصی روبلاکس می‌سازیم تا بازیکنان از طریق خلاقیت، سرگرمی و گیم‌پلی جذاب کنار هم باشند.",
+game1Title:"توسعه گیم‌پلی",game1Text:"ما مکانیک‌های جذاب، سیستم‌های تعاملی و تجربه‌های منحصربه‌فرد برای بازی‌های خود توسعه می‌دهیم.",
+game2Title:"ساخت دنیاها",game2Text:"ما نقشه‌ها و محیط‌های جذابی طراحی می‌کنیم که به هر بازی هویت خاص خود را می‌دهند.",
+game3Title:"طراحی بازی",game3Text:"ما رابط کاربری، سیستم پیشرفت و قابلیت‌های سرگرم‌کننده طراحی می‌کنیم.",
+game4Title:"تجربه‌های اختصاصی",game4Text:"هدف ما ساخت بازی‌های اختصاصی روبلاکس با ایده‌ها و ویژگی‌های منحصربه‌فرد است.",
 teamKicker:"افراد پشت استودیو",teamTitle:"معرفی اعضای استودیو",teamIntro:"با تیم مدیریتی Syntax Studios آشنا شوید.",
 roleFounder:"مالک و بنیان‌گذار استودیو",roleLead:"مدیر استودیو",roleVice:"معاون مدیر استودیو",roleManager:"مدیر اجرایی استودیو",
-pricingKicker:"شفاف و انعطاف‌پذیر",pricingTitle:"قیمت‌گذاری",pricingIntro:"قیمت پروژه به پیچیدگی، نیازها و حجم کار بستگی دارد.",pricingCaption:"محدوده قیمت استاندارد پروژه.",
-basicTitle:"پروژه‌های پایه",basic1:"کارهای ساده برنامه‌نویسی",basic2:"مدل‌های ساده سه‌بعدی",basic3:"عناصر پایه رابط کاربری",basic4:"محدوده محدود پروژه",
-standardTitle:"پروژه‌های استاندارد",standard1:"برنامه‌نویسی پیشرفته‌تر",standard2:"چندین دارایی یا مدل",standard3:"طراحی سفارشی رابط کاربری",standard4:"توسعه با حجم متوسط",
-advancedTitle:"پروژه‌های پیشرفته",advanced1:"وظایف پیچیده توسعه",advanced2:"سیستم‌های پیشرفته بازی",advanced3:"ساخت دقیق دارایی‌ها",advanced4:"نیازهای پروژه‌های بزرگ",popular:"بازه محبوب",
-pricingNote:"تمام پیشنهادها و پرداخت‌ها به دلار آمریکا هستند. قیمت نهایی بر اساس محدوده پروژه توافق می‌شود.",
-processKicker:"روش کار ما",processTitle:"فرآیند توسعه",processIntro:"یک روند کاری روشن به تبدیل ایده‌ها به پروژه‌های کامل کمک می‌کند.",
-step1Title:"مشاوره",step1Text:"درباره ایده‌ها، اهداف، نیازها و بودجه شما گفت‌وگو می‌کنیم.",
-step2Title:"توسعه",step2Text:"تیم ما وظایف توافق‌شده را انجام می‌دهد و ارتباط را حفظ می‌کند.",
-step3Title:"بررسی و تحویل",step3Text:"کار تکمیل‌شده را بررسی و فایل‌ها و دارایی‌های توافق‌شده را تحویل می‌دهیم.",
-contactKicker:"شروع گفتگو",contactTitle:"بیایید با هم چیزی بسازیم.",contactText:"پروژه‌ای در ذهن دارید یا به کمک توسعه نیاز دارید؟ با تیم ما تماس بگیرید.",
+passKicker:"محتوای ویژه",passTitle:"گیم‌پس‌ها",passIntro:"محتوای اضافی و امکانات ویژه بازی‌های ما را کشف کنید. گیم‌پس‌ها هم‌زمان با انتشار بازی‌ها در دسترس قرار می‌گیرند.",
+pass1Title:"گیم‌پس اول",pass1Text:"جزئیات و مزایا به‌زودی اعلام می‌شوند.",
+pass2Title:"گیم‌پس دوم",pass2Text:"اطلاعات بیشتر هنگام انتشار اعلام خواهد شد.",
+pass3Title:"گیم‌پس سوم",pass3Text:"این گیم‌پس در حال حاضر در دسترس نیست.",
+pendingStatus:"در انتظار عرضه",stockStatus:"ناموجود",
+processKicker:"روش ساخت ما",processTitle:"فرآیند توسعه",processIntro:"هر بازی با یک ایده آغاز می‌شود و از طریق برنامه‌ریزی، ساخت و آزمایش پیش می‌رود.",
+step1Title:"ایده‌پردازی",step1Text:"ایده اولیه، مسیر گیم‌پلی و چشم‌انداز بازی را مشخص می‌کنیم.",
+step2Title:"توسعه",step2Text:"دنیای بازی، سیستم‌ها، مکانیک‌ها و عناصر بصری را می‌سازیم.",
+step3Title:"آزمایش و انتشار",step3Text:"بازی‌ها را آزمایش و بهبود می‌دهیم تا برای بازیکنان آماده شوند.",
+contactKicker:"در ارتباط باشید",contactTitle:"به جامعه Syntax بپیوندید.",contactText:"برای دریافت اخبار بازی‌ها، انتشارهای آینده و پیشرفت‌های Syntax Studios ما را دنبال کنید.",
 discordButton:"پیوستن به دیسکورد",contactPortfolio:"مشاهده نمونه‌کارها",footerTag:"جهان می‌سازیم. امکانات خلق می‌کنیم.",rights:"تمام حقوق محفوظ است."
 },
 ru:{
-navHome:"Главная",navAbout:"О нас",navServices:"Услуги",navTeam:"Команда",navPricing:"Цены",navPortfolio:"Портфолио",navContact:"Контакты",
-eyebrow:"Независимая студия разработки Roblox",heroTitle:'Создаём миры.<br><span>Открываем возможности.</span>',
-heroText:"Мы превращаем смелые идеи в увлекательные проекты Roblox с помощью разработки, творчества и сотрудничества.",
-heroButton:"Наши услуги",portfolioButton:"Смотреть портфолио",
-aboutKicker:"Кто мы",aboutTitle:"Студия, созданная вокруг творчества",aboutIntro:"Мы воплощаем идеи с помощью продуманного дизайна, технических навыков и командной работы.",
-aboutCard1Title:"Наша студия",aboutCard1Text:"Syntax Studios — независимая студия разработки Roblox, создающая качественные цифровые проекты и помогающая авторам воплощать свои идеи.",
-aboutCard2Title:"Наша миссия",aboutCard2Text:"Мы стремимся выполнять надёжную, творческую и тщательно проработанную работу, поддерживая ясную связь с каждым клиентом.",
-aboutCard3Title:"Наш подход",aboutCard3Text:"Каждый проект начинается с понимания цели. Мы планируем, разрабатываем, проверяем и улучшаем результат.",
-statTeam:"Участники руководства студии",statServices:"Основные категории услуг",statPricing:"Стандартная стоимость проекта (USD)",
-servicesKicker:"Чем мы занимаемся",servicesTitle:"Наши услуги",servicesIntro:"Помощь в разработке проектов Roblox — от отдельных ресурсов до крупных игровых систем.",
-service1Title:"Скриптинг Roblox",service1Text:"Пользовательские скрипты Luau, игровые механики, интерактивные системы, логика и оптимизация.",
-service2Title:"3D-моделирование",service2Text:"Модели, объекты, элементы окружения и другие 3D-ресурсы для вашего проекта.",
-service3Title:"Дизайн UI/UX",service3Text:"Интерфейсы, меню, HUD и удобные макеты для улучшения игрового опыта.",
-service4Title:"Разработка игр",service4Text:"Концепции игр, создание карт, дизайн уровней и планирование игровых проектов.",
-teamKicker:"Люди за студией",teamTitle:"Команда студии",teamIntro:"Познакомьтесь с руководством Syntax Studios.",
+navHome:"Главная",navAbout:"О нас",navGames:"Наши игры",navTeam:"Команда",navGamepasses:"Геймпассы",navPortfolio:"Портфолио",navContact:"Контакты",
+eyebrow:"Независимая студия разработки игр Roblox",heroTitle:'Создаём миры.<br><span>Открываем возможности.</span>',
+heroText:"Мы создаём оригинальные игры Roblox благодаря творчеству, инновациям и сотрудничеству. Наша цель — дарить игрокам незабываемые впечатления.",
+heroButton:"Наши игры",portfolioButton:"Смотреть портфолио",
+aboutKicker:"КТО МЫ",aboutTitle:"Студия, созданная вокруг творчества",aboutIntro:"Мы воплощаем оригинальные идеи с помощью разработки игр, продуманного дизайна и командной работы.",
+aboutCard1Title:"Наша студия",aboutCard1Text:"Syntax Studios — независимая студия разработки игр Roblox, создающая оригинальные игры и запоминающиеся цифровые впечатления.",
+aboutCard2Title:"Наша миссия",aboutCard2Text:"Мы стремимся создавать интересные, творческие и тщательно проработанные игры.",
+aboutCard3Title:"Наше видение",aboutCard3Text:"Мы хотим расширять коллекцию оригинальных игр Roblox и создавать сообщество вокруг них.",
+statTeam:"Участники руководства студии",statFocus:"Направления разработки игр",statIdeas:"Идеи для изучения",
+gamesKicker:"ЧТО МЫ СОЗДАЁМ",gamesTitle:"Наши игры",gamesIntro:"Мы создаём оригинальные игры Roblox, объединяя игроков благодаря творчеству, развлечениям и увлекательному игровому процессу.",
+game1Title:"Разработка игрового процесса",game1Text:"Мы разрабатываем интересные игровые механики, интерактивные системы и уникальные впечатления для наших игр.",
+game2Title:"Создание миров",game2Text:"Мы создаём захватывающие карты и окружения, придающие каждой игре собственную индивидуальность.",
+game3Title:"Дизайн игр",game3Text:"Мы создаём интерфейсы, системы прогресса и игровые функции, делающие игру интереснее.",
+game4Title:"Оригинальные проекты",game4Text:"Наша цель — создавать оригинальные игры Roblox с уникальными концепциями и сообществами.",
+teamKicker:"ЛЮДИ ЗА СТУДИЕЙ",teamTitle:"Команда студии",teamIntro:"Познакомьтесь с руководством Syntax Studios.",
 roleFounder:"Владелец и основатель студии",roleLead:"Руководитель студии",roleVice:"Заместитель руководителя",roleManager:"Менеджер студии",
-pricingKicker:"Понятно и гибко",pricingTitle:"Наши цены",pricingIntro:"Стоимость проекта зависит от сложности, требований и объёма работы.",pricingCaption:"Стандартный диапазон цен.",
-basicTitle:"Базовые проекты",basic1:"Небольшие задачи по скриптингу",basic2:"Простые 3D-модели",basic3:"Базовые элементы интерфейса",basic4:"Ограниченный объём проекта",
-standardTitle:"Стандартные проекты",standard1:"Более сложный скриптинг",standard2:"Несколько ресурсов или моделей",standard3:"Индивидуальный дизайн интерфейса",standard4:"Разработка средней сложности",
-advancedTitle:"Продвинутые проекты",advanced1:"Сложные задачи разработки",advanced2:"Продвинутые игровые системы",advanced3:"Детальная работа над ресурсами",advanced4:"Крупные требования проекта",popular:"ПОПУЛЯРНЫЙ ДИАПАЗОН",
-pricingNote:"Все предложения и платежи рассчитываются в долларах США. Итоговая цена согласуется с учётом объёма проекта.",
-processKicker:"Как мы работаем",processTitle:"Процесс разработки",processIntro:"Понятный рабочий процесс помогает превратить идеи в готовые проекты.",
-step1Title:"Консультация",step1Text:"Мы обсуждаем ваши идеи, цели, требования и бюджет.",
-step2Title:"Разработка",step2Text:"Команда выполняет согласованные задачи и поддерживает связь.",
-step3Title:"Проверка и сдача",step3Text:"Мы проверяем готовую работу и передаём согласованные файлы и ресурсы.",
-contactKicker:"Начнём разговор",contactTitle:"Давайте создадим что-нибудь вместе.",contactText:"Есть идея проекта или нужна помощь с разработкой? Свяжитесь с нашей командой.",
+passKicker:"ЭКСКЛЮЗИВНЫЙ КОНТЕНТ",passTitle:"Геймпассы",passIntro:"Откройте дополнительные возможности и бонусы в наших играх Roblox. Геймпассы будут появляться по мере выхода игр.",
+pass1Title:"Геймпасс один",pass1Text:"Подробности и преимущества будут объявлены позже.",
+pass2Title:"Геймпасс два",pass2Text:"Дополнительная информация появится после выпуска.",
+pass3Title:"Геймпасс три",pass3Text:"Этот геймпасс сейчас недоступен.",
+pendingStatus:"СКОРО В ПРОДАЖЕ",stockStatus:"НЕТ В НАЛИЧИИ",
+processKicker:"КАК МЫ СОЗДАЁМ",processTitle:"Процесс разработки",processIntro:"Каждая игра начинается с идеи и проходит этапы планирования, создания и тестирования.",
+step1Title:"Концепция",step1Text:"Мы разрабатываем первоначальную идею, направление игрового процесса и видение проекта.",
+step2Title:"Разработка",step2Text:"Мы создаём игровой мир, системы, механики и визуальные элементы.",
+step3Title:"Тестирование и выпуск",step3Text:"Мы тестируем, улучшаем и готовим игры для игроков.",
+contactKicker:"ОСТАВАЙТЕСЬ НА СВЯЗИ",contactTitle:"Присоединяйтесь к сообществу Syntax.",contactText:"Следите за Syntax Studios, чтобы узнавать о наших играх, будущих релизах и разработках.",
 discordButton:"Присоединиться к Discord",contactPortfolio:"Открыть портфолио",footerTag:"Создаём миры. Открываем возможности.",rights:"Все права защищены."
 }
 };
@@ -574,12 +566,14 @@ if(dict[key]!==undefined)el.innerHTML=dict[key];
 document.getElementById("languageSelect").value=lang;
 try{localStorage.setItem("syntaxLanguage",lang)}catch(e){}
 }
+
 const selector=document.getElementById("languageSelect");
 let saved="en";
 try{saved=localStorage.getItem("syntaxLanguage")||"en"}catch(e){}
 selector.addEventListener("change",()=>applyLanguage(selector.value));
 applyLanguage(translations[saved]?saved:"en");
 
+if("IntersectionObserver" in window){
 const observer=new IntersectionObserver(entries=>{
 entries.forEach(entry=>{
 if(entry.isIntersecting){
@@ -589,6 +583,9 @@ observer.unobserve(entry.target);
 });
 },{threshold:.12});
 document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+}else{
+document.querySelectorAll(".reveal").forEach(el=>el.classList.add("visible"));
+}
 
 window.addEventListener("scroll",()=>{
 document.querySelector("nav").classList.toggle("scrolled",window.scrollY>20);
